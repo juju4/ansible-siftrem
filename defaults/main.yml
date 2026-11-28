@@ -233,7 +233,6 @@ siftrem_extra_dl:
   # - { url: '', s: '' }
 
 siftrem_extra_pip:
-  - cryptography==3.3.2
   - oletools[full]
   # - pybeagle  # failing on grpcio dependency, https://github.com/grpc/grpc/issues/19964
   - visidata
