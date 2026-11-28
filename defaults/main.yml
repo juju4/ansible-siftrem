@@ -243,6 +243,10 @@ siftrem_extra_pip:
   # blint requires PyYAML<6.0.0,>=5.4.1 - conflict with system package python3-yaml 5.3.1-1ubuntu0.1
   # - blint
   - binary-refinery
+  - pypstreader
+  - extract-msg
+  - eml-extractor
+  - mbox-extractor
 
 siftrem_extra_docker:
   - "radare/radare2"
